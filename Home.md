@@ -14,3 +14,5 @@ Remove the existing origin
 
 
 git pull origin <branch name | default master>
+---------------------------------------------
+Incorporates changes from a remote repository into the current branch.
