@@ -13,3 +13,4 @@ git remote rm origin
 Remove the existing origin
 
 
+git pull origin <branch name | default master>
